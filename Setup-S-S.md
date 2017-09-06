@@ -17,6 +17,7 @@ create a new config file for it
     `"method":"aes-256-cfb",`
     `"fast_open": false`
 `}`
+
 server, server_port, password need changed by yourself.
 then run this cmd to start service.
 
