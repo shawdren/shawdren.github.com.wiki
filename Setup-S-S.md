@@ -6,17 +6,18 @@ Setup SS for ubuntu
 
 create a new config file for it
 > etc/shadowsocks.json
-
-`{`
-    `"server":"my_server_ip",`
-    `"server_port":8388,`
-    `"local_address": "127.0.0.1",`
-    `"local_port":1080,`
-    `"password":"mypassword",`
-    `"timeout":300,`
-    `"method":"aes-256-cfb",`
-    `"fast_open": false`
-`}`
+````
+{
+    "server":"my_server_ip",
+    "server_port":8388,
+    "local_address": "127.0.0.1",
+    "local_port":1080,
+    "password":"mypassword",
+    "timeout":300,
+    "method":"aes-256-cfb",
+    "fast_open": false
+}
+````
 
 server, server_port, password need changed by yourself.
 then run this cmd to start service.
